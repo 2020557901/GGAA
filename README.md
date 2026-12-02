@@ -1,3 +1,16 @@
+# GGAA PC 整合包
+
+基于 Whiplash NVIDIA 的非官方 Windows x64 整合测试版。
+
+- **键鼠适配**：包含原生鼠标视角、驾驶键位、键鼠提示和 F9 键位编辑。默认鼠标左键加油，W 驾驶油门。
+- **手机操作**：首页滚轮左右切换 App；直接进入 App 后，滚轮同时模拟方向键上下和右摇杆上下。
+- **豪华版附加权益兼容**：包含本地附加权益处理。实际可用内容取决于你自行提供的游戏文件。
+- **便携默认配置**：请求 4K、DLSS Quality 和 4× 帧生成。实际支持取决于显卡、驱动和运行库。
+
+到 [Releases](https://github.com/2020557901/GGAA/releases) 下载便携 ZIP。解压后运行 `Play-GGAA.cmd`，选择自己的游戏 EXE。包内包含对应源码和 GPL 许可证。
+
+## 上游说明
+
 # Whiplash NVIDIA (`dev`)
 
 A compatibility layer that runs an Xbox Series title natively on Windows from
