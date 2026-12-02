@@ -1,0 +1,6 @@
+/bin/
+/data/
+/target/
+/nvidia-sdk/
+*.pdb
+*.log
