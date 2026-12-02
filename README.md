@@ -1,6 +1,6 @@
 # GGAA PC 整合包
 
-**[下载测试版 / Download preview](https://github.com/2020557901/GGAA/releases/download/v0.1.0-preview.1/GGAA-PC-Integration.zip)** · [发布说明 / Release notes](https://github.com/2020557901/GGAA/releases/tag/v0.1.0-preview.1)
+**[下载 v0.1.0 / Download v0.1.0](https://github.com/2020557901/GGAA/releases/download/v0.1.0/GGAA-PC-Integration.zip)** · [发布说明 / Release notes](https://github.com/2020557901/GGAA/releases/tag/v0.1.0)
 
 基于 Whiplash NVIDIA 的非官方 Windows x64 整合测试版。 这是个人借助 AI 整理、修改和打包的非官方整合版。
 
@@ -10,7 +10,7 @@
 - **便携默认配置**：请求 4K、DLSS Quality 和 4× 帧生成。实际支持取决于显卡、驱动和运行库。
 - **RTX 4090 实测**：4K 输出、DLSS Quality，部分游戏场景的原始渲染帧率约 **20–30 FPS**（帧生成前）。以上为个人单机测试，尚未经过广泛验证，实际表现随场景与硬件配置变化。
 
-到 [Releases](https://github.com/2020557901/GGAA/releases/tag/v0.1.0-preview.1) 下载便携 ZIP。解压后运行 `Play-GGAA.cmd`，选择自己的游戏 EXE。包内包含对应源码和 GPL 许可证。
+到 [Releases](https://github.com/2020557901/GGAA/releases/tag/v0.1.0) 下载便携 ZIP。解压后运行 `Play-GGAA.cmd`，选择自己的游戏 EXE。包内包含对应源码和 GPL 许可证。
 
 ## English · GGAA PC Integration Pack
 
@@ -22,7 +22,7 @@ An unofficial Windows x64 preview based on Whiplash NVIDIA. This is an unofficia
 - **Default graphics settings.** 4K output, DLSS Quality, and 4× frame generation where supported. Asset-based pipeline prediction, refreshes scoped to written ranges, and parallel CPU upload are disabled by default. The standard pipeline cache and upload-list reuse remain enabled.
 - **RTX 4090 performance.** Approximately **20–30 FPS before frame generation** in some gameplay scenes at 4K output with DLSS Quality. This was personal testing on a single PC and has not been widely verified. Performance varies by scene and hardware.
 
-Download **GGAA-PC-Integration.zip** from [Releases](https://github.com/2020557901/GGAA/releases/tag/v0.1.0-preview.1), extract it, run `Play-GGAA.cmd`, and select your own game executable. The archive includes the application, corresponding source code, a GPL license, and Chinese setup instructions. You supply the base game and any Deluxe Edition content.
+Download **GGAA-PC-Integration.zip** from [Releases](https://github.com/2020557901/GGAA/releases/tag/v0.1.0), extract it, run `Play-GGAA.cmd`, and select your own game executable. The archive includes the application, corresponding source code, a GPL license, and Chinese setup instructions. You supply the base game and any Deluxe Edition content.
 
 The preview passed offline input regression tests, OCR replay of previously captured phone screens, and portable launcher argument checks. Opening directly into an app in this build still awaits in-game validation.
 
