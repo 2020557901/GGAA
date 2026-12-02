@@ -1,6 +1,6 @@
 # GGAA PC 整合包
 
-基于 Whiplash NVIDIA 的非官方 Windows x64 整合测试版。
+基于 Whiplash NVIDIA 的非官方 Windows x64 整合测试版。 这是个人借助 AI 整理、修改和打包的非官方整合版。
 
 - **键鼠适配**：包含原生鼠标视角、驾驶键位、键鼠提示和 F9 键位编辑。默认鼠标左键加油，W 驾驶油门。
 - **手机操作**：首页滚轮左右切换 App；直接进入 App 后，滚轮同时模拟方向键上下和右摇杆上下。
@@ -12,7 +12,7 @@
 
 ## English · GGAA PC Integration Pack
 
-An unofficial Windows x64 preview based on Whiplash NVIDIA.
+An unofficial Windows x64 preview based on Whiplash NVIDIA. This is an unofficial personal build assembled, modified, and packaged with AI assistance.
 
 - **Keyboard and mouse support.** Native mouse camera control, keyboard driving controls, keyboard and mouse prompts, and an F9 key-binding editor. Left-click refuels and W accelerates when driving.
 - **In-game phone.** Scroll left or right through apps on the home screen. Inside an app, the wheel sends vertical D-pad and right-stick input, including when the phone opens directly into an app.
