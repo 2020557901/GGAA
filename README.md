@@ -10,6 +10,20 @@
 
 到 [Releases](https://github.com/2020557901/GGAA/releases) 下载便携 ZIP。解压后运行 `Play-GGAA.cmd`，选择自己的游戏 EXE。包内包含对应源码和 GPL 许可证。
 
+## English · GGAA PC Integration Pack
+
+An unofficial Windows x64 preview based on Whiplash NVIDIA.
+
+- **Keyboard and mouse support.** Native mouse camera control, keyboard driving controls, keyboard and mouse prompts, and an F9 key-binding editor. Left-click refuels and W accelerates when driving.
+- **In-game phone.** Scroll left or right through apps on the home screen. Inside an app, the wheel sends vertical D-pad and right-stick input, including when the phone opens directly into an app.
+- **Deluxe Edition add-on entitlement compatibility.** Available content depends on the game files you supply.
+- **Default graphics settings.** 4K output, DLSS Quality, and 4× frame generation where supported. Asset-based pipeline prediction, refreshes scoped to written ranges, and parallel CPU upload are disabled by default. The standard pipeline cache and upload-list reuse remain enabled.
+- **RTX 4090 performance.** Approximately **20–30 FPS before frame generation** in some gameplay scenes at 4K output with DLSS Quality. This was personal testing on a single PC and has not been widely verified. Performance varies by scene and hardware.
+
+Download **GGAA-PC-Integration.zip** from [Releases](https://github.com/2020557901/GGAA/releases), extract it, run `Play-GGAA.cmd`, and select your own game executable. The archive includes the application, corresponding source code, a GPL license, and Chinese setup instructions. You supply the base game and any Deluxe Edition content.
+
+The preview passed offline input regression tests, OCR replay of previously captured phone screens, and portable launcher argument checks. Opening directly into an app in this build still awaits in-game validation.
+
 ## 上游说明
 
 # Whiplash NVIDIA (`dev`)
